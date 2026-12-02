@@ -301,3 +301,11 @@ alter table public.task_assignees replica identity full;
 alter table public.task_labels    replica identity full;
 alter table public.team_members   replica identity full;
 alter table public.labels         replica identity full;
+
+-- ---------------------------------------------------------------------
+--  Table privileges: newer Supabase projects don't grant these by default.
+--  RLS above still limits every row to its owner.
+-- ---------------------------------------------------------------------
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.tasks, public.team_members, public.task_assignees, public.labels, public.task_labels, public.comments to authenticated;
+grant select on public.task_activity to authenticated;
