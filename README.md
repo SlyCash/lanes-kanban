@@ -2,7 +2,7 @@
 
 A Kanban board with drag and drop, guest accounts, and per-user data protected by Supabase Row Level Security. It is built with React, TypeScript and Vite, and talks to Supabase directly from the browser.
 
-**Live demo:** _add your Vercel/Netlify URL here_
+**Live demo:** https://lanes-kanban.vercel.app
 
 ## Features
 
